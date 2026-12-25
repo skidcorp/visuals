@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "xyz.skidcorp.visuals.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "client": [
+    "EntityRendererMixin",
+    "GuiIngameMixin",
+    "ItemRendererMixin",
+    "RenderGlobalMixin",
+    "WorldProviderMixin"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

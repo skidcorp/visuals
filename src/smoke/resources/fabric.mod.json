@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "skidvisuals-smoke",
+  "version": "1",
+  "environment": "client",
+  "entrypoints": {"init": ["xyz.skidcorp.visuals.smoke.Smoke"]},
+  "depends": {"skidvisuals": "*"}
+}
